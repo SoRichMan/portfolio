@@ -1,0 +1,106 @@
+{
+  "name": "Lead Capture → CRM Sync (Make.com)",
+  "notes": "Make.com blueprint. Import via Scenarios → Import Blueprint. Each module must be reconnected to your own account (Make requires manual auth).",
+  "synthesis": {
+    "description": "Webhook receives form lead → validate → push to CRM → welcome email → team notification",
+    "modules_order": [
+      "custom_webhook",
+      "text_parser_validate",
+      "router_valid",
+      "http_crm_push",
+      "email_welcome",
+      "slack_notify",
+      "http_respond_ok"
+    ]
+  },
+  "modules": [
+    {
+      "type": "custom_webhook:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": "YOUR_WEBHOOK_PATH",
+        "name": "Lead Webhook",
+        "filter": false,
+        "maxMatches": 1,
+        "url": "https://hook.make.com/YOUR_WEBHOOK_PATH"
+      },
+      "notes": "Copy the generated hook URL into your website form's action."
+    },
+    {
+      "type": "textParser:setTextPart",
+      "version": 1,
+      "parameters": {
+        "name": "Validate Email",
+        "text": "{{1.email}}",
+        "operation": "matchPattern",
+        "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+      },
+      "notes": "Filters invalid emails before CRM push."
+    },
+    {
+      "type": "util:FunctionSleep",
+      "version": 1,
+      "parameters": { "name": "Route" }
+    },
+    {
+      "type": "http:ActionSendData",
+      "version": 1,
+      "parameters": {
+        "name": "Push to CRM",
+        "url": "https://api.hubapi.com/crm/v3/objects/contacts",
+        "method": "post",
+        "headers": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer YOUR_CRM_API_KEY" }
+        ],
+        "bodyType": "json",
+        "contentType": "application/json",
+        "shareCookies": false
+      },
+      "notes": "Body: {\"properties\":{\"email\":\"{{1.email}}\",\"firstname\":\"{{1.name}}\",\"company\":\"{{1.company}}\",\"message\":\"{{1.message}}\",\"lead_source\":\"website\"}}"
+    },
+    {
+      "type": "email:ActionSendEmail",
+      "version": 1,
+      "parameters": {
+        "name": "Welcome Email",
+        "from": "YOUR_SENDER_EMAIL",
+        "to": "{{1.email}}",
+        "subject": "Thanks for reaching out!",
+        "bodyType": "html",
+        "html": "<p>Hi {{1.name}},</p><p>Thanks for your interest! We'll get back to you within 1 business day.</p>"
+      },
+      "notes": "Connect your email provider (Gmail etc.) in Make."
+    },
+    {
+      "type": "slack:ActionSendSlackMessage",
+      "version": 1,
+      "parameters": {
+        "name": "Notify Team",
+        "webhookUrl": "YOUR_SLACK_WEBHOOK",
+        "message": "New lead: {{1.name}} ({{1.company}}) — {{1.email}}"
+      },
+      "notes": "Optional. Use a Slack Incoming Webhook URL."
+    },
+    {
+      "type": "http:ActionSendData",
+      "version": 1,
+      "parameters": {
+        "name": "Respond OK",
+        "url": "={{1.hookUrl}}",
+        "method": "post",
+        "bodyType": "json",
+        "contentType": "application/json"
+      },
+      "notes": "Returns {\"success\":true} to the form."
+    }
+  ],
+  "metadata": {
+    "instantRestart": false,
+    "sequential": true,
+    "haltErrorName": null,
+    "onError": "",
+    "referenceName": "lead-capture-crm",
+    "notes": "This is a structural blueprint. Make.com import requires you to rebuild module connections and re-authenticate each service. Use docs/SETUP.md as the guided path."
+  }
+}
