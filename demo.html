@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Chat Widget — Live Demo</title>
+<style>
+  body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#0b1120;color:#e2e8f0;line-height:1.6}
+  .hero{max-width:720px;margin:0 auto;padding:80px 24px 40px;text-align:center}
+  .hero h1{font-size:2.4rem;margin-bottom:12px}
+  .hero h1 span{background:linear-gradient(90deg,#38bdf8,#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:#94a3b8;font-size:1.1rem}
+  .code{max-width:720px;margin:32px auto;background:#111c33;border:1px solid #1e293b;border-radius:12px;padding:20px 24px;font-family:ui-monospace,monospace;font-size:.85rem;color:#94a3b8;overflow-x:auto;text-align:left}
+  .code b{color:#38bdf8}
+  .hint{text-align:center;color:#64748b;font-size:.9rem;padding-bottom:60px}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>AI Chat <span>Widget</span></h1>
+    <p>Zero-dependency, embeddable chat UI for any website. Click the button in the corner →</p>
+  </div>
+  <div class="code">
+&lt;<b>script</b> src=<b>"ai-chat-widget.js"</b>&gt;&lt;/script&gt;<br>
+&lt;<b>script</b>&gt;<br>
+&nbsp;&nbsp;AIChatWidget.init({<br>
+&nbsp;&nbsp;&nbsp;&nbsp;title: <b>"Support"</b>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;greeting: <b>"Hi! How can I help?"</b>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;endpoint: <b>"/api/chat"</b> &nbsp;// or provider:<b>"openai"</b> + apiKey<br>
+&nbsp;&nbsp;});<br>
+&lt;/script&gt;
+  </div>
+  <p class="hint">Demo mode: replies are simulated. Add your own endpoint or OpenAI key to go live.</p>
+
+  <script src="ai-chat-widget.js"></script>
+  <script>
+    AIChatWidget.init({
+      title: "Demo Assistant",
+      subtitle: "Powered by AI Chat Widget",
+      greeting: "👋 Hi! I'm a demo widget. Try sending me a message.",
+      accent: "#38bdf8",
+      accent2: "#818cf8"
+    });
+  </script>
+</body>
+</html>
