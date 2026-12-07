@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoRichMan — AI Integration, Automation & Full-Stack Developer</title>
+<meta name="description" content="Freelance developer with 16 years of engineering experience. I integrate AI (chatbots, GPT API, agents), build workflow automation (n8n, Zapier, Python), and develop full-stack web apps with React and Node.js. Fast delivery, documented code, post-delivery support.">
+<meta name="keywords" content="AI integration, chatbot development, GPT API, AI agent, workflow automation, n8n, Zapier, Python scripting, React developer, Node.js developer, full-stack developer, web app development, WeChat Mini Program">
+<meta name="author" content="SoRichMan">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sorichman.github.io/portfolio/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SoRichMan — AI Integration, Automation & Full-Stack Developer">
+<meta property="og:description" content="16 years of engineering experience. AI chatbots, workflow automation, and full-stack web apps — delivered fast with documented code.">
+<meta property="og:url" content="https://sorichman.github.io/portfolio/">
+<meta property="og:site_name" content="SoRichMan Portfolio">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SoRichMan — AI Integration & Automation Developer">
+<meta name="twitter:description" content="AI chatbots, workflow automation, and full-stack web apps. 16 years of engineering experience.">
+
+<!-- Favicon (inline SVG) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-weight='bold'>&lt;/&gt;</text></svg>">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "SoRichMan — Freelance Development Services",
+  "description": "AI integration, workflow automation, and full-stack web development services.",
+  "url": "https://sorichman.github.io/portfolio/",
+  "areaServed": "Worldwide",
+  "knowsAbout": ["AI Integration", "Chatbot Development", "OpenAI API", "AI Agents", "Workflow Automation", "n8n", "Zapier", "Python", "React", "Node.js", "Full-Stack Development", "WeChat Mini Programs"],
+  "priceRange": "$30-$1000"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do we start a project?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You send me a short brief of what you need. I reply with questions, a fixed timeline, and a fixed price. Work starts after you approve the plan — and payments are always held safely by the platform (Fiverr or Upwork)." }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I actually receive at delivery?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Working code deployed to your hosting, full source code, setup documentation, and a short walkthrough video so you or your team can maintain it." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you use AI to write the code?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes — AI-assisted development for speed, but every line is reviewed, tested, and documented by me. You get production-quality code, not raw AI output." }
+    },
+    {
+      "@type": "Question",
+      "name": "What if something breaks after delivery?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Every project includes a support window (7–14 days depending on scope) for free bug fixes. Beyond that, I'm available for maintenance agreements." }
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg:#0b1120; --bg2:#0f172a; --card:#111c33; --line:#1e293b;
+  --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --accent2:#818cf8;
+  --green:#34d399; --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,17,32,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:ui-monospace,monospace;font-weight:700;font-size:1.15rem;color:var(--text)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:var(--muted);font-size:.92rem;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.btn{display:inline-block;padding:10px 22px;border-radius:10px;font-weight:600;font-size:.95rem;transition:transform .15s,box-shadow .15s}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04121f}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(56,189,248,.35)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Hero */
+.hero{padding:96px 0 72px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:700px;height:500px;background:radial-gradient(ellipse,rgba(56,189,248,.14),transparent 65%);pointer-events:none}
+.badge{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);margin-bottom:24px;background:var(--bg2)}
+.badge b{color:var(--green)}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;font-weight:800;margin-bottom:20px}
+.hero h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{max-width:640px;margin:0 auto 36px;color:var(--muted);font-size:1.1rem}
+.hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;gap:48px;justify-content:center;margin-top:56px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat .num{font-size:1.9rem;font-weight:800;color:var(--accent)}
+.stat .lbl{font-size:.85rem;color:var(--muted)}
+
+/* Sections */
+section{padding:72px 0}
+section h2{font-size:1.9rem;font-weight:800;margin-bottom:12px;text-align:center}
+section .lead{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 48px}
+
+/* Services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card .icon{font-size:1.9rem;margin-bottom:16px;display:block}
+.card h3{font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+.card ul{list-style:none;font-size:.9rem;color:var(--muted)}
+.card li{padding:4px 0 4px 22px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.price-tag{display:inline-block;margin-top:16px;padding:4px 12px;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.3);border-radius:999px;font-size:.8rem;color:var(--accent)}
+
+/* Stack */
+.stack-wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.chip{padding:8px 18px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--muted);font-family:ui-monospace,monospace}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.step{text-align:center;padding:28px 20px}
+.step .n{width:44px;height:44px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04121f;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.step h3{font-size:1.02rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.9rem}
+
+/* FAQ */
+.faq{max-width:720px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.faq summary{padding:18px 24px;cursor:pointer;font-weight:600;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:24px;color:var(--accent);font-size:1.3rem}
+.faq details[open] summary::after{content:"−"}
+.faq .answer{padding:0 24px 20px;color:var(--muted);font-size:.95rem}
+
+/* CTA */
+.cta-box{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.12));border:1px solid rgba(56,189,248,.3);border-radius:20px;padding:56px 40px;text-align:center}
+.cta-box h2{margin-bottom:12px}
+.cta-box p{color:var(--muted);margin-bottom:28px}
+
+footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--muted);font-size:.85rem}
+
+@media(max-width:640px){
+  .nav-links a:not(.btn){display:none}
+  .hero{padding:64px 0 48px}
+  .stats{gap:28px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">&lt;SoRichMan<span>/&gt;</span></div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://www.fiverr.com/ifubin" class="btn btn-primary">Hire Me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="badge">● Available for new projects — <b>16 years of engineering experience</b></div>
+    <h1>AI Integration, Automation<br>& <span class="grad">Full-Stack Development</span></h1>
+    <p class="sub">I help businesses put AI and automation to work — chatbots, GPT-powered tools, workflow automation, and production-grade web apps. Delivered fast, fully documented, with post-delivery support.</p>
+    <div class="hero-cta">
+      <a href="https://www.fiverr.com/ifubin" class="btn btn-primary">Get a Quote on Fiverr →</a>
+      <a href="#services" class="btn btn-ghost">View Services</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">16+</div><div class="lbl">Years in software</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl">Service lines</div></div>
+      <div class="stat"><div class="num">100%</div><div class="lbl">Code reviewed & tested</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="container">
+    <h2>What I Build</h2>
+    <p class="lead">Fixed scope, fixed price, fixed timeline. Every delivery includes source code, documentation, and a walkthrough.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="icon">🤖</span>
+        <h3>AI Integration & Chatbots</h3>
+        <p>Bring AI into your product without the complexity.</p>
+        <ul>
+          <li>Customer support chatbots</li>
+          <li>Document Q&A assistants</li>
+          <li>GPT / LLM API integration</li>
+          <li>AI agents for business workflows</li>
+        </ul>
+        <span class="price-tag">from $150</span>
+      </div>
+      <div class="card">
+        <span class="icon">⚙️</span>
+        <h3>Workflow Automation</h3>
+        <p>Stop doing repetitive tasks manually. Save hours every week.</p>
+        <ul>
+          <li>n8n / Zapier workflows</li>
+          <li>Report generation & data pipelines</li>
+          <li>Monitoring & alert systems</li>
+          <li>Batch file processing</li>
+        </ul>
+        <span class="price-tag">from $50</span>
+      </div>
+      <div class="card">
+        <span class="icon">🌐</span>
+        <h3>Full-Stack Web Apps</h3>
+        <p>Fast, responsive websites and web applications with modern stacks.</p>
+        <ul>
+          <li>React / Next.js frontends</li>
+          <li>Node.js / Express backends</li>
+          <li>Databases & authentication</li>
+          <li>Deployment included</li>
+        </ul>
+        <span class="price-tag">from $100</span>
+      </div>
+      <div class="card">
+        <span class="icon">📱</span>
+        <h3>WeChat Mini Programs</h3>
+        <p>Reach Chinese customers with a professional mini program.</p>
+        <ul>
+          <li>Native & uni-app development</li>
+          <li>Cloud development setup</li>
+          <li>Review submission guidance</li>
+          <li>Rejection fix expertise</li>
+        </ul>
+        <span class="price-tag">from $80</span>
+      </div>
+      <div class="card">
+        <span class="icon">🔧</span>
+        <h3>Website Fixes & Customization</h3>
+        <p>Website acting up? Need it to look different? Fast turnaround.</p>
+        <ul>
+          <li>Bug fixes & speed optimization</li>
+          <li>WordPress / Shopify themes</li>
+          <li>Plugin setup & configuration</li>
+          <li>E-commerce store setup</li>
+        </ul>
+        <span class="price-tag">from $30</span>
+      </div>
+      <div class="card">
+        <span class="icon">🐍</span>
+        <h3>Python Scripting & Data</h3>
+        <p>Custom scripts that handle the tedious work for you.</p>
+        <ul>
+          <li>Web scraping (public data only)</li>
+          <li>Data cleaning & transformation</li>
+          <li>API integration scripts</li>
+          <li>Scheduled jobs & cron automation</li>
+        </ul>
+        <span class="price-tag">from $40</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack" style="background:var(--bg2)">
+  <div class="container">
+    <h2>Tech Stack</h2>
+    <p class="lead">Battle-tested tools, chosen for maintainability — not hype.</p>
+    <div class="stack-wrap">
+      <span class="chip">Python</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">TypeScript</span>
+      <span class="chip">React</span>
+      <span class="chip">Next.js</span>
+      <span class="chip">Node.js</span>
+      <span class="chip">Express</span>
+      <span class="chip">OpenAI API</span>
+      <span class="chip">n8n</span>
+      <span class="chip">Zapier</span>
+      <span class="chip">PostgreSQL</span>
+      <span class="chip">MongoDB</span>
+      <span class="chip">Tailwind CSS</span>
+      <span class="chip">Docker</span>
+      <span class="chip">Git</span>
+      <span class="chip">WeChat Mini Program</span>
+      <span class="chip">WordPress</span>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <h2>How It Works</h2>
+    <p class="lead">A simple, transparent process — no surprises, no scope creep.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Share Your Brief</h3>
+        <p>Tell me what you need. I ask the right questions and reply with a plan.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Fixed Price & Timeline</h3>
+        <p>You get a clear quote and deadline before any work starts. You approve, we begin.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Build with Updates</h3>
+        <p>I develop in short cycles and keep you posted. Every line reviewed and tested.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Deliver & Support</h3>
+        <p>Deployed code + documentation + walkthrough video, plus a free support window.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg2)">
+  <div class="container">
+    <h2>FAQ</h2>
+    <p class="lead">Everything clients usually ask before ordering.</p>
+    <div class="faq">
+      <details>
+        <summary>How do we start a project?</summary>
+        <div class="answer">You send me a short brief of what you need. I reply with questions, a fixed timeline, and a fixed price. Work starts after you approve the plan — and payments are always held safely by the platform (Fiverr or Upwork).</div>
+      </details>
+      <details>
+        <summary>What do I actually receive at delivery?</summary>
+        <div class="answer">Working code deployed to your hosting, full source code, setup documentation, and a short walkthrough video so you or your team can maintain it.</div>
+      </details>
+      <details>
+        <summary>Do you use AI to write the code?</summary>
+        <div class="answer">Yes — AI-assisted development for speed, but every line is reviewed, tested, and documented by me. You get production-quality code, not raw AI output.</div>
+      </details>
+      <details>
+        <summary>What if something breaks after delivery?</summary>
+        <div class="answer">Every project includes a support window (7–14 days depending on scope) for free bug fixes. Beyond that, I'm available for maintenance agreements.</div>
+      </details>
+      <details>
+        <summary>What kinds of projects do you not take?</summary>
+        <div class="answer">I don't build anything for gambling, adult, illegal, or fraudulent purposes, and I only scrape public, non-personal data. Clear boundaries mean a smooth working relationship.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Ready to automate something?</h2>
+      <p>Send me a message on Fiverr with your idea — I'll reply with a plan, timeline, and fixed price.</p>
+      <a href="https://www.fiverr.com/ifubin" class="btn btn-primary">Start a Project →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 SoRichMan · AI Integration · Automation · Full-Stack Development</p>
+    <p style="margin-top:6px">Built with care. Payments secured via Fiverr & Upwork escrow.</p>
+  </div>
+</footer>
+
+</body>
+</html>
